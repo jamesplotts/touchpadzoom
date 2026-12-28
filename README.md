@@ -6,6 +6,8 @@
 
 Hold **Ctrl+Shift** and move the mouse up or down to zoom in Railroader — made for laptops, touchpads, and remote-streaming setups without a scroll wheel.
 
+![Touchpad Zoom settings under Preferences > Input](docs/preferences.jpg)
+
 ## What it does
 
 - Hold **Ctrl+Shift** and move the mouse **up** to zoom in, **down** to zoom out (without Alt, so remote-streaming combos like Moonlight's Ctrl+Alt+Shift aren't affected).
