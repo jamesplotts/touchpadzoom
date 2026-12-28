@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>TouchpadZoom</AssemblyName>
+    <RootNamespace>TouchpadZoom</RootNamespace>
+    <!-- The game's 0Harmony.dll is built for 4.8. -->
+    <TargetFramework>net48</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <GameAssembly Include="Railroader.Modding" />
+    <GameAssembly Include="Railroader" />
+    <GameAssembly Include="UnityEngine" />
+    <GameAssembly Include="UnityEngine.CoreModule" />
+    <GameAssembly Include="UnityEngine.InputLegacyModule" />
+    <GameAssembly Include="Unity.InputSystem" />
+    <GameAssembly Include="UnityEngine.UI" />
+    <GameAssembly Include="UnityEngine.UIModule" />
+    <GameAssembly Include="Newtonsoft.Json" />
+    <GameAssembly Include="netstandard" />
+    <GameAssembly Include="0Harmony" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+{
+  "identifier": "jamesplotts/touchpadzoom",
+  "version": "__VERSION__",
+  "name": "Touchpad Zoom",
+  "author": "jamesplotts",
+  "url": "https://github.com/jamesplotts/touchpadzoom",
+  "license": "MITNC-1.0",
+  "description": "Hold Ctrl+Shift and move the mouse up or down to zoom the camera or map. Handy on laptops and touchpads without a scroll wheel; toggleable in Preferences > Input.",
+  "assemblies": ["TouchpadZoom.dll"],
+  "dependencies": {
+    "required": ["rr/game >=0.6.0"]
+  }
+}
